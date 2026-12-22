@@ -3,7 +3,7 @@
   "name": "jobspipe",
   "displayName": "JobsPipe",
   "version": "1.0.1",
-  "description": "Search live job postings from 30+ job boards and detect the technologies a company runs on its domain.",
+  "description": "Search live job postings from 60+ job boards and detect the technologies a company runs on its domain.",
   "author": {
     "name": "JobsPipe",
     "url": "https://jobspipe.dev"
