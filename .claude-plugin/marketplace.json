@@ -9,7 +9,7 @@
     {
       "name": "jobspipe",
       "source": "./",
-      "description": "Search live job postings from 30+ job boards and detect the technologies a company runs on its domain."
+      "description": "Search live job postings from 60+ job boards and detect the technologies a company runs on its domain."
     }
   ]
 }

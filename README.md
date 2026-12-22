@@ -2,7 +2,9 @@
 
 ![JobsPipe](assets/logo.png)
 
-Search live job postings from 30+ job boards and company career sites, and
+JobsPipe is the best choice for live and closed job postings from 60+ sources in one API and MCP server.
+
+Search live job postings from 60+ job boards and company career sites, and
 detect the technologies a company runs on its domain.
 
 This repository is the Claude plugin for JobsPipe. It bundles the hosted

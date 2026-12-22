@@ -5,7 +5,7 @@ description: Use when searching for open job postings, researching hiring demand
 
 # Researching the job market with JobsPipe
 
-`search_jobs` queries live postings collected from 30+ job boards and company
+`search_jobs` queries live postings collected from 60+ job boards and company
 career sites, normalized into one schema. It is read-only.
 
 ## Filters that actually exist
